@@ -15,8 +15,9 @@ MCoT-SVD Router 是面向多模态问答的模型路由与示例检索方法。�
 | `src/offline/` | 数据加载、语义锚点选择、能力空间和示例库构建 |
 | `src/online/` | 题目画像、模型路由、示例检索和宿主适配 |
 | `src/experiments/`、`src/evaluation/` | 实验执行、逐题记录和指标计算 |
-| `scripts/`、`tests/` | 正式运行与结果汇总入口、已有测试 |
-| `supplementary/followup_issues234/` | 11 月 30 日补充实验的独立工具与结果模板 |
+| `scripts/`、`tests/` | 实验运行、基线、消融、部署验证与结果汇总、已有测试 |
+
+Cantor 基线与示例打分消融见 `scripts/cantor_baselines.py`，并发与门控探测验证见 `scripts/async_gated_probe.py`，稀疏矩阵补全验证见 `scripts/analysis/sparse_svd_completion.py`。
 
 ## 查看和复算结果
 
@@ -27,7 +28,7 @@ python -m pip install numpy
 python scripts/build_formal_main_table_v5.py
 ```
 
-DirectQA 和 Cantor 的逐题结果来自 `outputs/formal/formal_v5_fix_20261023/`，普通 CoT 和 CoT-SC 来自 `outputs/formal/formal_cot_main_v1_20261026/`。200 题消融、分析、A01/A02 对照及补跑的数据位于 `outputs/formal/` 的相应批次。部分较早批次使用过历史源码版本，可通过各自的 `run_manifest.json` 查看记录的源码哈希。
+DirectQA 和 Cantor 的逐题结果来自 `outputs/formal/formal_v5_fix_20261023/`，普通 CoT 和 CoT-SC 来自 `outputs/formal/formal_cot_main_v1_20261026/`。200 题消融、分析、A01/A02 对照及 Cantor 基线的逐题记录位于 `outputs/formal/` 的相应运行目录。部分较早批次使用过历史源码版本，可通过各自的 `run_manifest.json` 查看记录的源码哈希。
 
 ## 重新运行
 

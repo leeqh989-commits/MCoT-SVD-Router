@@ -3,8 +3,8 @@ Issue 4 / Table 1 (A1) Minimalist CPU Verification Script:
 30% Random-Masked Sparse Matrix Completion comparing Row-Centered Truncated SVD vs. Raw Mean/Zero-Imputed Baseline.
 
 Usage with your real offline 6x200 binary correctness matrix S:
-    python issue4_sparse_svd_completion.py --matrix path/to/S_mathvista.npy --rank 4 --mask-rate 0.30 --trials 50
-    python issue4_sparse_svd_completion.py --matrix path/to/S_scienceqa.csv --rank 3 --mask-rate 0.30 --trials 50
+    python scripts/analysis/sparse_svd_completion.py --matrix path/to/S_mathvista.npy --rank 4 --mask-rate 0.30 --trials 50
+    python scripts/analysis/sparse_svd_completion.py --matrix path/to/S_scienceqa.csv --rank 3 --mask-rate 0.30 --trials 50
 
 Supports .npy, .csv (L x K binary values), or .json (2D list).
 Runs entirely on CPU in < 1 second.
